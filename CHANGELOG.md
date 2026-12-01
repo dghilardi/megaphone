@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.2] 2026-12-01
+
+### Changed
+
+- Refresh Rust dependencies, including the Prometheus exporter and the Kubernetes test client.
+
 ## [0.11.1] 2026-10-22
 ### Fixed
 - Docker build warning about inconsistent `FROM ... AS` casing

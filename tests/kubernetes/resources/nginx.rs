@@ -53,7 +53,7 @@ pub fn nginx_deployment() -> Deployment {
             name: Some(String::from("nginx")),
             ..Default::default()
         },
-        spec: Some(DeploymentSpec {
+        spec: DeploymentSpec {
             selector: LabelSelector {
                 match_labels: Some(
                     [(String::from("app"), String::from("nginx"))]
@@ -99,7 +99,7 @@ pub fn nginx_deployment() -> Deployment {
                 ..Default::default()
             },
             ..Default::default()
-        }),
+        },
         ..Default::default()
     }
 }

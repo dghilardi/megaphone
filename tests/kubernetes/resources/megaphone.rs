@@ -14,7 +14,7 @@ pub fn megaphone_sts(replicas: i32) -> StatefulSet {
             name: Some(String::from("megaphone")),
             ..Default::default()
         },
-        spec: Some(StatefulSetSpec {
+        spec: StatefulSetSpec {
             replicas: Some(replicas),
             selector: LabelSelector {
                 match_labels: Some(
@@ -82,7 +82,7 @@ pub fn megaphone_sts(replicas: i32) -> StatefulSet {
                 ..Default::default()
             },
             ..Default::default()
-        }),
+        },
         status: None,
     }
 }
