@@ -7,6 +7,7 @@ authors = ["Davide Ghilardi <dghila@d71.dev>"]
 description = "Reverse proxy for long running requests and server streaming"
 keywords = [ "http", "reverse-proxy", "infrastructure", "cloud" ]
 repository = "https://github.com/dghilardi/megaphone"
+homepage = "https://dghilardi.github.io/megaphone-website/docs/"
 license = "AGPL-3.0-only"
 readme = "README.md"
 

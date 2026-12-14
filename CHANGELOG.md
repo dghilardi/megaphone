@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Shorten the README and link it to the documentation site, which is also set as the package homepage.
+
 ## [0.11.3] 2026-12-14
 
 ### Security
