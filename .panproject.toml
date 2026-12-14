@@ -1,6 +1,9 @@
 [vcs]
 software = "Git"
 
+[vcs.strict]
+mainline = "main"
+
 [modules.megaphone]
 path = "."
 packageManager = "Cargo"
