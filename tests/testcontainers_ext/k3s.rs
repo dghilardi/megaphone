@@ -1,4 +1,4 @@
-use testcontainers::core::{ContainerPort, WaitFor};
+use testcontainers::core::{ContainerPort, ImageSelection, WaitFor};
 use testcontainers::Image;
 
 const NAME: &str = "rancher/k3s";
@@ -15,8 +15,8 @@ impl Image for K3s {
         NAME
     }
 
-    fn tag(&self) -> &str {
-        TAG
+    fn image_selection(&self) -> ImageSelection {
+        ImageSelection::Tag(TAG.into())
     }
 
     fn ready_conditions(&self) -> Vec<WaitFor> {
