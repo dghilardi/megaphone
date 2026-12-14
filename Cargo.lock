@@ -1949,9 +1949,9 @@ checksum = "7ebb8d8732c6a6df3d8f032a82911cfc747e00efb95cc46e8d0acd5b5b88570c"
 
 [[package]]
 name = "megaphone"
-version = "0.10.5"
+version = "0.10.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "daa378c1f6402c09cfa403b9c92f418342ce12b1e74535a28f7c4d22641a5584"
+checksum = "9d562b1b9f105744702844ea92709358b3b35bc675b2f31fa76c76f672e9c7ab"
 dependencies = [
  "anyhow",
  "bytes",
@@ -1973,7 +1973,7 @@ dependencies = [
 
 [[package]]
 name = "megaphone-broker"
-version = "0.11.2"
+version = "0.11.3"
 dependencies = [
  "anyhow",
  "axum",
