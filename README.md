@@ -14,7 +14,7 @@ Your backend creates a channel and writes events to it. The client reads them fr
 docker run --rm -p 127.0.0.1:3000:3000 \
   -e MEGAPHONE_AGENT=main \
   -e MEGAPHONE_AGENT_WARMUP_SECS=0 \
-  dghila/megaphone:0.11.3
+  dghila/megaphone:0.11.4
 ```
 
 Then follow the [Quick Start](https://dghilardi.github.io/megaphone-website/docs/#quickstart) to create a channel, write an event and read it.
