@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.5] 2026-12-22
+
 ### Changed
 
 - Refresh README with brand banner, suite overview, `progress` event quick start (`MEGAPHONE_ALLOW_CONSUMER_WRITE=false`), limitations, and license section.
