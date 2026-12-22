@@ -20,7 +20,7 @@ docker run --rm -p 127.0.0.1:3000:3000 \
   -e MEGAPHONE_AGENT=main \
   -e MEGAPHONE_AGENT_WARMUP_SECS=0 \
   -e MEGAPHONE_ALLOW_CONSUMER_WRITE=false \
-  dghila/megaphone:0.11.4
+  dghila/megaphone:0.11.5
 ```
 
 In a second terminal, create a channel, write a job `progress` event to its producer address, and read it from its consumer address:
