@@ -4,10 +4,11 @@ version = "0.11.4"
 edition = "2021"
 
 authors = ["Davide Ghilardi <dghila@d71.dev>"]
-description = "Reverse proxy for long running requests and server streaming"
-keywords = [ "http", "reverse-proxy", "infrastructure", "cloud" ]
+description = "Self-hosted HTTP broker for streaming backend events to clients over short-lived channels."
+keywords = ["http", "long-polling", "streaming", "ndjson", "events"]
 repository = "https://github.com/dghilardi/megaphone"
-homepage = "https://dghilardi.github.io/megaphone-website/docs/"
+homepage = "https://dghilardi.github.io/megaphone-website/"
+documentation = "https://dghilardi.github.io/megaphone-website/docs/"
 license = "AGPL-3.0-only"
 readme = "README.md"
 

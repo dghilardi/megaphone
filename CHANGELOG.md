@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Refresh README with brand banner, suite overview, `progress` event quick start (`MEGAPHONE_ALLOW_CONSUMER_WRITE=false`), limitations, and license section.
+- Update Cargo metadata (`description`, `keywords`, `homepage`, `documentation`).
+
 ## [0.11.4] 2026-12-21
 
 ### Changed
